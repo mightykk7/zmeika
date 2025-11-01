@@ -1,0 +1,3 @@
+﻿  zmeika.cpp
+C:\Users\st310-02\Desktop\pract_RatovskijM\zmeika\zmeika.cpp(137,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  zmeika.vcxproj -> C:\Users\st310-02\Desktop\pract_RatovskijM\zmeika\x64\Debug\zmeika.exe
